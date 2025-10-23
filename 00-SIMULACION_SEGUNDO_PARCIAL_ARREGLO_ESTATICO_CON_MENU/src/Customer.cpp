@@ -23,7 +23,7 @@ string Customer::getName()
 
 string Customer::getSurname() 
 {
-    return name;
+    return surname;
 }
 
 string Customer::getAddress() 
